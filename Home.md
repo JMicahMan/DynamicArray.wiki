@@ -30,17 +30,28 @@
 **DynamicArray**
 
 +DynamicArray()
+
 +~DynamicArray()
+
 +isEmpty()const:bool
+
 +insert(const T&):void
+
 +remove():void
+
 +sort():void
+
 +print():void
+
 +clear():void
+
 +search(const T&):bool
 
+
 -ArySize:int
+
 -SizeFilled:int
+
 -arry:T*
 
 
