@@ -25,10 +25,7 @@
 
 1. _System Architecture_
 
-| 
-|:-----------
-| 
-| 
+
 
 **DynamicArray**
 
@@ -46,10 +43,7 @@
 -SizeFilled:int
 -arry:T*
 
-|
-|:------------
-|
-|
+
 
 2. _User Interface GIF_
 
